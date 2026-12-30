@@ -9,3 +9,31 @@ data/conversations/
 checkpoints/
 *.pt
 *.pth
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Frontend
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Personal datasets
+data/raw/
+data/processed/
+data/conversations/
+
+# Model checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# macOS
+.DS_Store
